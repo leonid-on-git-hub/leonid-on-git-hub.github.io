@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html xmlns:ng="http://angularjs.org" lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>Programmer</title>
+	<meta http-equiv="Cache-control" content="public">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="MobileOptimized" content="320" />
+	<meta name="HandheldFriendly" content="true" />
+
+	<link rel="short icon" href="favicon.ico" />
+	<link rel="stylesheet" type="text/css" href="style/app.css" />
+
+	<script type="text/javascript" src="script/angular.min.js"></script>
+	<script type="text/javascript" src="script/angular-route.min.js"></script>
+	<script type="text/javascript" src="script/angular-animate.min.js"></script>
+
+	<script type="text/javascript" src="script/app.js"></script>
+
+	<link rel="preload" href="content/image/cursor/hand_cursor.cur" as="image">
+	<link rel="preload" href="content/image/icon/esc.png" as="image">
+	<link rel="preload" href="content/image/icon/playOff.png" as="image">
+	<link rel="preload" href="content/image/icon/backward.png" as="image">
+	<link rel="preload" href="content/image/icon/forward.png" as="image">
+	<link rel="preload" href="content/image/icon/playOn.png" as="image">
+	<link rel="preload" href="content/image/icon/enter.png" as="image">
+	<link rel="preload" href="content/image/border/border-image-contacts.svg" as="image">
+	<link rel="preload" href="content/image/technology/csharp.png" as="image">
+	<link rel="preload" href="content/image/technology/sql.png" as="image">
+	<link rel="preload" href="content/image/technology/dotnet.png" as="image">
+	<link rel="preload" href="content/image/technology/javascript.png" as="image">
+	<link rel="preload" href="content/image/technology/typescript.png" as="image">
+	<link rel="preload" href="content/image/technology/react.png" as="image">
+	<link rel="preload" href="content/image/technology/sencha_extjs.png" as="image">
+	<link rel="preload" href="content/image/technology/iis_w.png" as="image">
+	<link rel="preload" href="content/image/technology/apachejmeter.png" as="image">
+	<link rel="preload" href="content/image/technology/mssqls_w.png" as="image">
+	<link rel="preload" href="content/image/technology/oracle_database.png" as="image">
+	<link rel="preload" href="content/image/technology/windows.png" as="image">
+	<link rel="preload" href="content/image/technology/linux.png" as="image">
+	<link rel="preload" href="content/image/icon/console.png" as="image">
+	<link rel="preload" href="content/image/icon/webdev.png" as="image">
+	<link rel="preload" href="content/image/icon/db.png" as="image">
+	<link rel="preload" href="content/image/icon/address.png" as="image">
+	<link rel="preload" href="content/image/icon/phone.png" as="image">
+	<link rel="preload" href="content/image/icon/email.png" as="image">
+	<link rel="preload" href="content/image/icon/skype.png" as="image">
+	<link rel="preload" href="content/image/icon/telegram-white-logo.png" as="image">
+	<link rel="preload" href="content/image/icon/donat_circle.png" as="image">
+	<link rel="preload" href="content/image/icon/github.png" as="image">
+	<link rel="preload" href="content/image/icon/performance.png" as="image">
+	<link rel="preload" href="content/image/animation/sending.gif" as="image">
+	<link rel="preload" href="content/image/background/background.jpg" as="image">
+</head>
+
+<body ng-app="sitename_app" class="force-overflow scrollbar">
+	<div id="sitename" ng-controller="navigationCtrl">
+		<!-- Navigation -->
+		<div id="sitename-navigation-wrapper" class="animate-show-hide-top">
+			<ul class="sitename-navigation-path">
+				<li ng-repeat="pathItem in breadcrumbMenu">
+					<a href="#!/{{pathItem.Name}}" aria-label="Breadcrumb menu link">{{pathItem.Title}}</a>
+					&nbsp;/&nbsp;
+				</li>
+				<li class="copyright">
+					<span>&copy; Leonid, {{currentYear}}&nbsp;</span>
+				</li>
+			</ul>
+			<div id="sitename-navigation" class="centered">
+				<div id="sitename-navigation-menu">
+					<!-- /Menu -->
+					<ul>
+						<li ng-repeat="page in mainPages" class="navigation-menu-li">
+							<a href="#!/{{page.Name}}" aria-label="Site page link">{{page.Title | uppercase}}</a>
+						</li>
+					</ul>
+					<!-- /Menu -->
+				</div>
+			</div>
+
+			<ul class="sitename-navigation-path">
+			</ul>
+
+		</div>
+		<!-- /Navigation -->
+
+		<!-- Content -->
+		<div id="sitename-content-wrapper">
+			<main ng-view id="sitename-content" class="animate-show-hide-bottom"></main>
+		</div>
+		<!-- /Content -->
+
+	</div>
+</body>
+
+</html>

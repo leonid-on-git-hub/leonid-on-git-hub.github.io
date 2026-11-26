@@ -1,0 +1,17 @@
+<annotation source="annotations" class="annotation right"></annotation>
+
+<h2 class="centered content-header-1">{{textContent}}</h2>
+<ul class="no-list images-list centered">
+	<li ng-repeat="image in images" class="technologies-list">
+		<a href="{{image.Url}}" target="_blank">
+			<img ng-src="{{image.ImageUrl}}" alt="{{image.Title}}" title="{{image.Title}}" align="middle" />
+		</a>
+	</li>
+</ul>
+
+<style type="text/css">
+	.technologies-list {
+		display: inline;
+		list-style: none;
+	}
+</style>

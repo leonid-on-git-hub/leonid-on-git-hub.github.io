@@ -1,0 +1,137 @@
+<annotation source="annotations" class="annotation right"></annotation>
+
+<!-- Personal details + Google map -->
+
+<div class="centered contacts">
+	<table class="contact-table centered image-table-small contacts-wrapper ">
+		<tr ng-repeat="contact in contacts" on-finish-render>
+			<td class="contact-link-td">
+				<img ng-src="{{contact.imgUrl}}" title="{{contact.imgTitle}}" alt="{{contact.imgTitle}}"
+					class="inline-block" />
+
+				<div ng-switch on="contact.Name" class="inline-block">
+					<div ng-switch-when="address">
+						<span class="highlight-text">
+							{{contact.Data}}
+						</span>
+					</div>
+					<div ng-switch-when="email">
+						<span>
+							<a href="mailto:{{contact.Data}}" class="highlight-text">
+								{{contact.Data}}
+							</a>
+						</span>
+					</div>
+					<div ng-switch-when="phonenumber">
+						<span>
+							<a href="tel:{{contact.Data}}" class="highlight-text">
+								{{contact.Data}}
+							</a>
+						</span>
+					</div>
+					<div ng-switch-when="skype">
+						<span>
+							<a href="skype:{{contact.Data}}?call" class="highlight-text">
+								{{contact.Data}}
+							</a>
+						</span>
+					</div>
+					<div ng-switch-when="telegram">
+						<span>
+							<a href="https://t.me/{{contact.Data}}" class="highlight-text" target="_blank">
+								{{contact.Data}}
+							</a>
+						</span>
+					</div>
+					<div ng-switch-when="github">
+						<span>
+							<a href="https://github.com/{{contact.Data}}" class="highlight-text" target="_blank">
+								{{contact.Data}}
+							</a>
+						</span>
+					</div>
+					<div ng-switch-when="donation">
+						<span>
+							<a href="https://donatello.to/u/{{contact.Data}}" class="highlight-text" target="_blank">
+								{{contact.Data}}
+							</a>
+						</span>
+					</div>
+					<div ng-switch-default>
+						<span>
+							<a href="{{contact.Data}}" class="highlight-text" target="_blank">
+								{{contact.Data}}
+							</a>
+						</span>
+					</div>
+				</div>
+			</td>
+		</tr>
+	</table>
+			<!-- <div ng-show="showSendingForm" class="send-message-form">
+				<label for="message-textarea">
+					<h2 class="type-message-label">Message:
+						<h2 />
+				</label>
+				<div>
+					<form name="messageForm">
+						<textarea id="message-textarea" ng-model="message" name="message" cols="40" rows="3"
+							class="message-textarea"></textarea>
+						<br />
+						<br />
+						<div class="send-button-div">
+							<button type="submit" ng-click="send()" class="send-button">
+								Send
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+			<div class="sending-animation-div" ng-show="showSending">
+				<img src="content/image/animation/sending.gif" class="sending-animation-img" alt="Sending..."
+					title="Sending..." />
+			</div> -->
+</div>
+
+
+<style type="text/css">
+	.message-textarea {
+		background: transparent;
+		color: rgb(255, 215, 0);
+		height: 140px;
+		border: 2px solid blue;
+		padding: 10px;
+		font-size: 0.5em;
+		display: block;
+		margin: auto;
+		width: 90%;
+	}
+
+	.send-button {
+		background: transparent;
+		color: #32CD32;
+		border: 2px solid #32CD32;
+		display: block;
+		margin-left: auto;
+		margin-right: auto;
+		font-size: 0.6em;
+		cursor: url('../../image/cursor/hand_cursor.cur'), auto;
+	}
+
+	.send-button:active {
+		background-color: black;
+		font-size: 0.5em;
+		background: transparent;
+	}
+
+	.highlight-text:hover {
+		font-weight: bolder;
+		text-decoration: underline;
+	}
+
+	.send-button-div {
+		height: 2em;
+		align-items: center;
+		display: flex;
+	}
+</style>

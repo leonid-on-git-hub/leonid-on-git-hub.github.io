@@ -1,0 +1,75 @@
+{
+	"Annotations": [
+		"I just like IT development, it is my true passion.",
+		"To me, development is a science."
+	],
+	"TextContent": "I am graduate software engineer with 5+ years of professional experience in software development.",
+	"Technologies": [
+		{
+			"Name": "csharp",
+			"Title": "C#",
+			"ImageFileName": "csharp.png",
+			"Url": "https://dotnet.microsoft.com/en-us/languages/csharp"
+		},
+		{
+			"Name": "dotnet",
+			"Title": ".NET",
+			"ImageFileName": "dotnet.png",
+			"Url": "https://dotnet.microsoft.com/"
+		},
+		{
+			"Name": "typescript",
+			"Title": "Type Script",
+			"ImageFileName": "typescript.png",
+			"Url": "https://www.typescriptlang.org/"
+		},
+		{
+			"Name": "javascript",
+			"Title": "Java Script",
+			"ImageFileName": "javascript.png",
+			"Url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+		},
+		{
+			"Name": "react",
+			"Title": "React",
+			"ImageFileName": "react.png",
+			"Url": "https://react.dev/"
+		},
+		{
+			"Name": "ext-js",
+			"Title": "ExtJS",
+			"ImageFileName": "sencha_extjs.png",
+			"Url": "https://www.sencha.com/products/extjs/"
+		},
+		{
+			"Name": "mssqls",
+			"Title": "MS Sql Server",
+			"ImageFileName": "mssqls_w.png",
+			"Url": "https://www.microsoft.com/en-us/sql-server"
+		},
+		{
+			"Name": "oracledatabase",
+			"Title": "Oracle Database",
+			"ImageFileName": "oracle_database.png",
+			"Url": "https://www.oracle.com/database/"
+		},
+		{
+			"Name": "apachejmeter",
+			"Title": "Apache JMeter",
+			"ImageFileName": "apachejmeter.png",
+			"Url": "https://jmeter.apache.org/"
+		},
+		{
+			"Name": "windows",
+			"Title": "Windows",
+			"ImageFileName": "windows.png",
+			"Url": "https://www.microsoft.com/en-us/windows/"
+		},
+		{
+			"Name": "linux",
+			"Title": "Linux",
+			"ImageFileName": "linux.png",
+			"Url": "http://www.linux.org/"
+		}
+	]
+}

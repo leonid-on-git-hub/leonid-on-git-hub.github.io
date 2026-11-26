@@ -1,0 +1,28 @@
+{
+	"Annotations": [
+		"I believe in quality development, attention to detail,",
+		"efficiency and user-friendly content look."
+	],
+	"Services": [
+		{
+			"Title": "C#/.NET",
+			"Text": "Computer science solutions development. Building any app with .NET.",
+			"Image": "content/image/icon/console.png"
+		},
+		{
+			"Title": "Web",
+			"Text": "Full stack web applications development. Building web apps with React or ExtJS.",
+			"Image": "content/image/icon/webdev.png"
+		},
+		{
+			"Title": "Database",
+			"Text": "Database manipulation, definition, control, transaction and administration.",
+			"Image": "content/image/icon/db.png"
+		},
+		{
+			"Title": "Performance",
+			"Text": "Functional testing of behavior and performance measurement of web applications. CPU usage performance analysis. Detection and fixing of memory leaks.",
+			"Image": "content/image/icon/performance.png"
+		}
+	]
+}

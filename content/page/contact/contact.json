@@ -1,0 +1,20 @@
+{
+  "Annotations": [
+    "If you want to tell me \"hello\" or ask a question,",
+    "just send an email."
+  ],
+  "Contacts": [
+    {
+      "Name": "email",
+      "Data": "leonid.on@outlook.com",
+      "imgUrl": "content/image/icon/email.png",
+      "imgTitle": "Email"
+    },
+    {
+      "Name": "github",
+      "Data": "leonid-on-git-hub",
+      "imgUrl": "content/image/icon/github.png",
+      "imgTitle": "GitHub"
+    }
+  ]
+}

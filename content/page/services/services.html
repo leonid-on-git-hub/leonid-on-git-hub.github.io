@@ -1,0 +1,19 @@
+<div class="page-services clear-fix">
+
+	<annotation source="annotations" class="annotation right"></annotation>
+
+	<table class="centered image-table services-table">
+		<tr ng-repeat="service in services">
+			<td>
+				<img ng-src="{{service.Image}}" align="left" title="Service" />
+			</td>
+			<td>
+				<h3>{{service.Title}}</h3>
+				<p>
+					{{service.Text}}
+				</p>
+			</td>
+		</tr>
+		<table>
+
+</div>

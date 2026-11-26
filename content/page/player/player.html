@@ -1,0 +1,33 @@
+<div class="player">
+	<!-- <img id="playerImgBackward" src="content/image/icon/backward.png" title="Backward" alt="Backward" ng-click="backward();" />
+	<img id="playerImgForward" src="content/image/icon/forward.png" title="Forward" alt="Forward" ng-click="forward();" />	 -->
+	&nbsp;
+	<img id="playerImgPlay" src="content/image/icon/playOff.png" title="Play" alt="Play" ng-click="playOnOff($event);" />
+</div>
+
+<style type="text/css">
+	.player {
+		position: fixed;
+		bottom: 1.5%;
+		right: 2%;
+		z-index: 99;
+	}
+
+	#playerImgBackward,
+	#playerImgForward {
+		width: 5.5vh;
+		height: 5.5vh;
+	}
+
+	#playerImgPlay {
+		width: 8vh;
+		height: 8vh;
+	}
+
+	#playerImgPlay:hover,
+	#playerImgBackward:hover,
+	#playerImgForward:hover {
+		cursor: url('../../image/cursor/hand_cursor.cur'), auto;
+
+	}
+</style>
